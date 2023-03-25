@@ -1,6 +1,6 @@
 ### What it is
 
-Browser telegram-bot app.
+Browser telegram-bot app (based on react.js).
 1) Easy to run
 2) Easy to develop
 
