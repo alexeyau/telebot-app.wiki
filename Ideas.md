@@ -1,5 +1,6 @@
 Simple
 - Generate uniq random place (in given range)
+- Register form
 
 Complex
 - Show goods and ask for order
