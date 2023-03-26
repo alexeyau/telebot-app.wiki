@@ -5,10 +5,11 @@ Browser telegram-bot app (based on react.js).
 2) Easy to develop
 
 ### How to run app:
-1) Clone repo
-2) Checkout develop branch
-3) npm i
-4) npm run dev
+1) git clone [repo]
+2) cd telebot-app
+3) git checkout develop
+4) npm i
+5) npm run dev
 
 ### Ideas
 [wiki/Ideas](https://github.com/alexeyau/telebot-app/wiki/Ideas)
